@@ -1,0 +1,31 @@
+{
+  "Реализм": [
+    "incase_style_v3-1_ponyxl_ilff.safetensors",
+    "sakimib.safetensors"
+  ],
+  "Shiny": [
+    "shiny_nai_pdxl.safetensors"
+  ],
+  "TRT": [
+    "TRT0.1v.safetensors"
+  ],
+  "Ingrid": [
+    "ingrid_pony_V7-000020.safetensors"
+  ],
+  "Chihunhentai ": [
+    "style2.safetensors"
+  ],
+  "ATRex": [
+    "ATRex_style-10.safetensors"
+  ],
+
+  "3D": [
+    "Master-Honey_3D.safetensors"
+  ],
+  "Detailer": [
+    "StS_PonyXL_Detail_Slider_v1.4_iteration_3.safetensors"
+  ],
+  "Light": [
+    "Dramatic Lighting Slider.safetensors"
+  ]
+}

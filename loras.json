@@ -1,0 +1,69 @@
+{
+  "TRT0.1v.safetensors": {
+    "on": false,
+    "strength": 1.25,
+    "strengthTwo": 1.0
+  },
+  "STYLEKazuhiroNSLT.safetensors": {
+    "on": false,
+    "strength": 1.0,
+    "strengthTwo": 0.9
+  },
+  "Anipai_style-07.safetensors": {
+    "on": false,
+    "strength": 1.0,
+    "strengthTwo": 0.85
+  },
+  "incase_style_v3-1_ponyxl_ilff.safetensors": {
+    "strength": 0.6,
+    "strengthTwo": 0.6
+  },
+  "sakimib.safetensors": {
+    "strength": 0.35,
+    "strengthTwo": 0.35
+  },
+  "add-detail-xl.safetensors": {
+    "strength": 0.8,
+    "strengthTwo": 1.0
+  },
+  "AIイラストおじさん(1).safetensors": {
+    "strength": 1.0,
+    "strengthTwo": 2.0
+  },
+  "shiny_nai_pdxl.safetensors": {
+    "strength": 0.15,
+    "strengthTwo": 1.0
+  },
+  "CHP(pony)0.1v-000022.safetensors": {
+    "strength": 1.0,
+    "strengthTwo": 1.0
+  },
+  "Style_Asanagi_XL_ff.safetensors": {
+    "strength": 1.0,
+    "strengthTwo": 1.0
+  },
+  "overwatch_rule34_xl_pd_goofy_16.safetensors": {
+    "strength": 1.0,
+    "strengthTwo": 1.0
+  },
+  "Master-Honey_3D.safetensors": {
+    "strength": 1.0,
+    "strengthTwo": 1.0
+  },
+  "StylePonyXL_SelfMindSources_3D.safetensors": {
+    "strength": 1.0,
+    "strengthTwo": 1.0
+  },
+  "X3DLycoXL.safetensors": {
+    "strength": 0.8,
+    "strengthTwo": 0.8
+  },
+  "StS_PonyXL_Detail_Slider_v1.4_iteration_3.safetensors": {
+    "strength": 1.6,
+    "strengthTwo": 1.6
+  },
+  "Dramatic Lighting Slider.safetensors": {
+    "strength": 3.0,
+    "strengthTwo": 3.0
+  }
+}

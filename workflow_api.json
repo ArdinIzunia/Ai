@@ -1,0 +1,1890 @@
+{
+  "2": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "incase_style_v3-1_ponyxl_ilff.safetensors",
+        "strength": 0.6,
+        "strengthTwo": 0.6
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "sakimib.safetensors",
+        "strength": 0.35,
+        "strengthTwo": 0.35
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "add-detail-xl.safetensors",
+        "strength": 0.8,
+        "strengthTwo": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "shiny_nai_pdxl.safetensors",
+        "strength": 0.15,
+        "strengthTwo": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "TRT0.1v.safetensors",
+        "strength": 1,
+        "strengthTwo": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "Master-Honey_3D.safetensors",
+        "strength": 1,
+        "strengthTwo": 1
+      },
+      "lora_7": {
+        "on": true,
+        "lora": "StS_PonyXL_Detail_Slider_v1.4_iteration_3.safetensors",
+        "strength": 2.2,
+        "strengthTwo": 2.2
+      },
+      "lora_8": {
+        "on": true,
+        "lora": "Dramatic Lighting Slider.safetensors",
+        "strength": 2,
+        "strengthTwo": 2
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "ingrid_pony_V7-000020.safetensors",
+        "strength": 1,
+        "strengthTwo": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "style2.safetensors",
+        "strength": 1,
+        "strengthTwo": 1
+      },
+      "lora_11": {
+        "on": true,
+        "lora": "ATRex_style-10.safetensors",
+        "strength": 1,
+        "strengthTwo": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "29",
+        0
+      ],
+      "clip": [
+        "29",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "8": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "0893 bunny girl_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "translucent_bunnysuit_v0.1-pony.safetensors",
+        "strength": 1
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "fishnet bunny_pony_V1.0.safetensors",
+        "strength": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "reverse-bunnysuit-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "attire_virgindestroyer_ponyXL-05.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "virgin-killer-sweater-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "open-chest-sweater-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "micro_bikini.safetensors",
+        "strength": 1
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "slingshot_bikini.safetensors",
+        "strength": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "front-zipper-swimsuit-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_11": {
+        "on": false,
+        "lora": "cat-lingerie-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_12": {
+        "on": false,
+        "lora": "Cow_Bikini_Lingere.safetensors",
+        "strength": 1
+      },
+      "lora_13": {
+        "on": false,
+        "lora": "0847 nun costume_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_14": {
+        "on": false,
+        "lora": "lemon0013-Latex Nun Special_pony_v1.safetensors",
+        "strength": 1
+      },
+      "lora_15": {
+        "on": false,
+        "lora": "lemon0038-Sexy BDSM Costume 2_pony_v1.safetensors",
+        "strength": 1
+      },
+      "lora_16": {
+        "on": false,
+        "lora": "latex-princess-ot6-1560.safetensors",
+        "strength": 1
+      },
+      "lora_17": {
+        "on": false,
+        "lora": "Fantasy_Outfit_devouring_leap.safetensors",
+        "strength": 1
+      },
+      "lora_18": {
+        "on": false,
+        "lora": "Clothing_Fishnet_Bodysuit.safetensors",
+        "strength": 1
+      },
+      "lora_19": {
+        "on": false,
+        "lora": "Harem Outfit.safetensors",
+        "strength": 1
+      },
+      "lora_20": {
+        "on": false,
+        "lora": "fatesmaid-fe-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_21": {
+        "on": false,
+        "lora": "Office Lady.safetensors",
+        "strength": 1
+      },
+      "lora_22": {
+        "on": false,
+        "lora": "gk-cheongsam-sdxl.safetensors",
+        "strength": 1
+      },
+      "lora_23": {
+        "on": false,
+        "lora": "cocktail-dress-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_24": {
+        "on": false,
+        "lora": "yoga-pants-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_25": {
+        "on": false,
+        "lora": "slutty_dress_v1.1-pony.safetensors",
+        "strength": 1
+      },
+      "lora_26": {
+        "on": false,
+        "lora": "0739 St. Louis Luxurious Wheels dress_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_27": {
+        "on": false,
+        "lora": "wedding dress_noobai_V1.0.safetensors",
+        "strength": 1
+      },
+      "lora_28": {
+        "on": false,
+        "lora": "gothic-fashion-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_29": {
+        "on": false,
+        "lora": "biker-clothes-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_30": {
+        "on": false,
+        "lora": "negligee-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_31": {
+        "on": false,
+        "lora": "madokawa-dress-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_32": {
+        "on": false,
+        "lora": "heattech-leotard-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_33": {
+        "on": false,
+        "lora": "vis007_Sheer_Bodysuit_01.safetensors",
+        "strength": 1
+      },
+      "lora_34": {
+        "on": false,
+        "lora": "latexbodysuit.safetensors",
+        "strength": 1
+      },
+      "lora_35": {
+        "on": false,
+        "lora": "heart_succubus-08.safetensors",
+        "strength": 1
+      },
+      "lora_36": {
+        "on": false,
+        "lora": "lemon0021-Latex Maid_pony_v1.safetensors",
+        "strength": 1
+      },
+      "lora_37": {
+        "on": false,
+        "lora": "0853 Maid in black stockings_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_38": {
+        "on": false,
+        "lora": "raidenb.safetensors",
+        "strength": 1
+      },
+      "lora_39": {
+        "on": false,
+        "lora": "Clothing_Fishnet_Bodysuit.safetensors",
+        "strength": 1
+      },
+      "lora_40": {
+        "on": false,
+        "lora": "samus-aran-cosplay-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_41": {
+        "on": false,
+        "lora": "traditional-nun-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_42": {
+        "on": false,
+        "lora": "bodystocking_PDXL.safetensors",
+        "strength": 1.5
+      },
+      "lora_43": {
+        "on": false,
+        "lora": "fishnet-bodystocking-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_44": {
+        "on": false,
+        "lora": "xainra_dnshlerenv_egyegaliou24.safetensors",
+        "strength": 1
+      },
+      "lora_45": {
+        "on": false,
+        "lora": "0996 Mizuko Shiranui Clothing_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_46": {
+        "on": false,
+        "lora": "0937 Regensburg Dark Dragon and the Coast of Light Costume_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_47": {
+        "on": false,
+        "lora": "condom belt xl.safetensors",
+        "strength": 1
+      },
+      "lora_48": {
+        "on": false,
+        "lora": "condom_on_nipples_pdxl_goofy.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "10",
+        0
+      ],
+      "clip": [
+        "10",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "9": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "mouth-drool-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "uterus-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "fellatio-gesture-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "Fellatio Gesture.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "pubic tattoo_Pony_V1.0.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "yandere-trance-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "tsundere-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "full-face-blush-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "good-morning-my-brother-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "hands-on-anothers-shoulders-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_11": {
+        "on": false,
+        "lora": "hair-tie-in-mouth-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_12": {
+        "on": false,
+        "lora": "KzyGuyMeme.safetensors",
+        "strength": 1.4
+      },
+      "lora_13": {
+        "on": false,
+        "lora": "Head_Backponu.safetensors",
+        "strength": 1
+      },
+      "lora_14": {
+        "on": false,
+        "lora": "guided-breast-grab-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "59",
+        0
+      ],
+      "clip": [
+        "59",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "10": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "genshin_v4.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "wuthering_waves_all (1).safetensors",
+        "strength": 1
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "fate-kama-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "scathach-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "lanceralter-pdxl-nvwls-v1.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "artoruler-pdxl-nvwls-v1.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "koyanskaya-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "skadi-caster-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "omi_san_fgo_pdxl_goofy.safetensors",
+        "strength": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "ereshkigal-babylonia-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_11": {
+        "on": false,
+        "lora": "ishtar-babylonia-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_12": {
+        "on": false,
+        "lora": "morgan-le-fay-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_13": {
+        "on": false,
+        "lora": "Nitocris_XL.safetensors",
+        "strength": 1
+      },
+      "lora_14": {
+        "on": false,
+        "lora": "NIKKE_Noir.safetensors",
+        "strength": 1
+      },
+      "lora_15": {
+        "on": false,
+        "lora": "rapi-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_16": {
+        "on": false,
+        "lora": "NIKKE_Blanc.safetensors",
+        "strength": 1
+      },
+      "lora_17": {
+        "on": false,
+        "lora": "Blue_Archive_Aru.safetensors",
+        "strength": 1
+      },
+      "lora_18": {
+        "on": false,
+        "lora": "Blue_Archive_Asuna.safetensors",
+        "strength": 1
+      },
+      "lora_19": {
+        "on": false,
+        "lora": "Blue_Archive_Rio.safetensors",
+        "strength": 1
+      },
+      "lora_20": {
+        "on": false,
+        "lora": "Blue_Archive_Toki-000003.safetensors",
+        "strength": 1
+      },
+      "lora_21": {
+        "on": false,
+        "lora": "karin-kakudate-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_22": {
+        "on": false,
+        "lora": "musashi(ponyV2)-000038.safetensors",
+        "strength": 1
+      },
+      "lora_23": {
+        "on": false,
+        "lora": "hindenburg(ponyv3)-000034.safetensors",
+        "strength": 1
+      },
+      "lora_24": {
+        "on": false,
+        "lora": "Sessyoin_Kiara_Pdxl-09.safetensors",
+        "strength": 1
+      },
+      "lora_25": {
+        "on": false,
+        "lora": "minamoto-no-raikou-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_26": {
+        "on": false,
+        "lora": "cantarella(pony)-V2.safetensors",
+        "strength": 1
+      },
+      "lora_27": {
+        "on": false,
+        "lora": "pony_chisa_wuthering_waves-58.safetensors",
+        "strength": 1
+      },
+      "lora_28": {
+        "on": false,
+        "lora": "arknights-mudrock-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_29": {
+        "on": false,
+        "lora": "Trigger__Charon_Zenless_Zone_Zero_-_for_Pony-000008.safetensors",
+        "strength": 2
+      },
+      "lora_30": {
+        "on": false,
+        "lora": "vocaloid_rabbitholemiku_ponyXL.safetensors",
+        "strength": 1
+      },
+      "lora_31": {
+        "on": false,
+        "lora": "nejire-hadou-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_32": {
+        "on": false,
+        "lora": "Yidhari_zzz.safetensors",
+        "strength": 1
+      },
+      "lora_33": {
+        "on": false,
+        "lora": "Dehya_Genshin_Impact.safetensors",
+        "strength": 1
+      },
+      "lora_34": {
+        "on": false,
+        "lora": "miku-hatsune-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_35": {
+        "on": false,
+        "lora": "Kyouka Uzen.safetensors",
+        "strength": 1
+      },
+      "lora_36": {
+        "on": false,
+        "lora": "CoconutXL-v1-07.safetensors",
+        "strength": 1
+      },
+      "lora_37": {
+        "on": false,
+        "lora": "NekoparaChocola-Pony-v1-07.safetensors",
+        "strength": 1
+      },
+      "lora_38": {
+        "on": false,
+        "lora": "Yvonne_Arknights_Endfield.safetensors",
+        "strength": 1
+      },
+      "lora_39": {
+        "on": false,
+        "lora": "Zhuang_Fangyi_Arknights_Endfield.safetensors",
+        "strength": 1
+      },
+      "lora_40": {
+        "on": false,
+        "lora": "Mi_Fu_Arknights_Endfield.safetensors",
+        "strength": 1
+      },
+      "lora_41": {
+        "on": false,
+        "lora": "Fluorite_Arknights_Endfield.safetensors",
+        "strength": 1
+      },
+      "lora_42": {
+        "on": false,
+        "lora": "Last_Rite_Arknights_Endfield.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "21",
+        0
+      ],
+      "clip": [
+        "21",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "11": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "ZenlessZoneZeroPDXL.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "EvelynV1-Aesthetic.safetensors",
+        "strength": 1
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "AstroYao.safetensors",
+        "strength": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "Jane_Doe_ZZZ_V2.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "zzz_zhuyuan_ponyXL-v11.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "Char-ZZZ-Yixuan-V2-Pony.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "VivianV1-Aesthetic.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "SH_HSR_Feixiao_Civ-000006.safetensors",
+        "strength": 1
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "ChamBlackSwanPonyXL.safetensors",
+        "strength": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "honkai-kafka-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_11": {
+        "on": false,
+        "lora": "firefly_V3_pony.safetensors",
+        "strength": 1
+      },
+      "lora_12": {
+        "on": false,
+        "lora": "TheHerta-Aesthetic.safetensors",
+        "strength": 1
+      },
+      "lora_13": {
+        "on": false,
+        "lora": "0830 Black Swan (Honkai Star Rail) Fans Clothing_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_14": {
+        "on": false,
+        "lora": "Himeko PDXL.safetensors",
+        "strength": 1
+      },
+      "lora_15": {
+        "on": false,
+        "lora": "Chen_ark2-03.safetensors",
+        "strength": 1
+      },
+      "lora_16": {
+        "on": false,
+        "lora": "arknights-mudrock-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_17": {
+        "on": false,
+        "lora": "arknights_skadi_ponyXL.safetensors",
+        "strength": 1
+      },
+      "lora_18": {
+        "on": false,
+        "lora": "Xianyun XL PD v1 goofy.safetensors",
+        "strength": 1
+      },
+      "lora_19": {
+        "on": false,
+        "lora": "genshin-eula-ingame-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_20": {
+        "on": false,
+        "lora": "lisa-minci-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_21": {
+        "on": false,
+        "lora": "genshin-shenhe-ingame-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_22": {
+        "on": false,
+        "lora": "genshin-yelan-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_23": {
+        "on": false,
+        "lora": "hsr-topaz-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_24": {
+        "on": false,
+        "lora": "yae-miko-ingame-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_25": {
+        "on": false,
+        "lora": "JeanXL-Aesthetic.safetensors",
+        "strength": 1
+      },
+      "lora_26": {
+        "on": false,
+        "lora": "raiden-shogun-ingame-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_27": {
+        "on": false,
+        "lora": "Yvonne_Pony.safetensors",
+        "strength": 1
+      },
+      "lora_28": {
+        "on": false,
+        "lora": "volume-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_29": {
+        "on": false,
+        "lora": "Black_Swan.safetensors",
+        "strength": 1
+      },
+      "lora_30": {
+        "on": false,
+        "lora": "ChamBlackSwanPonyXL.safetensors",
+        "strength": 1
+      },
+      "lora_31": {
+        "on": false,
+        "lora": "VTuber_Cha_Cha-000014.safetensors",
+        "strength": 1
+      },
+      "lora_32": {
+        "on": false,
+        "lora": "VTuber_Demenishki.safetensors",
+        "strength": 1
+      },
+      "lora_33": {
+        "on": false,
+        "lora": "VTuber_Hakos_Baelz.safetensors",
+        "strength": 1
+      },
+      "lora_34": {
+        "on": false,
+        "lora": "VTuber_Ouro_Kronii_r2-000008.safetensors",
+        "strength": 1
+      },
+      "lora_35": {
+        "on": false,
+        "lora": "VTuber_Pekomama.safetensors",
+        "strength": 1
+      },
+      "lora_36": {
+        "on": false,
+        "lora": "VTuber_Silvervale-[Pruned].safetensors",
+        "strength": 1
+      },
+      "lora_37": {
+        "on": false,
+        "lora": "Enterprise_XL_pony_v1.safetensors",
+        "strength": 1
+      },
+      "lora_38": {
+        "on": false,
+        "lora": "Bremerton-JeloXL.safetensors",
+        "strength": 1
+      },
+      "lora_39": {
+        "on": false,
+        "lora": "owari xl.safetensors",
+        "strength": 1
+      },
+      "lora_40": {
+        "on": false,
+        "lora": "rupee-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_41": {
+        "on": false,
+        "lora": "rosanna-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_42": {
+        "on": false,
+        "lora": "redhood-nikke-richy-v2_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_43": {
+        "on": false,
+        "lora": "redshoes-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_44": {
+        "on": false,
+        "lora": "marciana-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_45": {
+        "on": false,
+        "lora": "NIKKE_Ade.safetensors",
+        "strength": 1
+      },
+      "lora_46": {
+        "on": false,
+        "lora": "NIKKE_Helm-000006.safetensors",
+        "strength": 1
+      },
+      "lora_47": {
+        "on": false,
+        "lora": "NIKKE_Mast-000002.safetensors",
+        "strength": 1
+      },
+      "lora_48": {
+        "on": false,
+        "lora": "NIKKE_Viper-000005.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "71",
+        0
+      ],
+      "clip": [
+        "71",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "21": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "Ahri_KDA_pdxl_Incrs_v1.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "Ahri_KDAAllOut_pdxl_Incrs_v1.safetensors",
+        "strength": 1
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "Ahri_SpiritBlossom_pdxl_Incrs_v1.safetensors",
+        "strength": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "KDA_AllOut_KaiSa_PonyXL.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "shylily xl pd.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "chizuru-ichinose-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "shion_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "raphtalia-s3-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "marine-houshou-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "kurumi-tokisaki-rasiel-s5-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_11": {
+        "on": false,
+        "lora": "yoko03 e11.safetensors",
+        "strength": 1
+      },
+      "lora_12": {
+        "on": false,
+        "lora": "esdeath-anime-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_13": {
+        "on": false,
+        "lora": "2b-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_14": {
+        "on": false,
+        "lora": "yor-briar-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_15": {
+        "on": false,
+        "lora": "rin-tohsaka-emiyachi-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_16": {
+        "on": false,
+        "lora": "RIAS.safetensors",
+        "strength": 1
+      },
+      "lora_17": {
+        "on": false,
+        "lora": "akeno-himejima-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_18": {
+        "on": false,
+        "lora": "akane-kurokawa-s2-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_19": {
+        "on": false,
+        "lora": "haremroxanne-pdxl-nvwls-v1.safetensors",
+        "strength": 1
+      },
+      "lora_20": {
+        "on": false,
+        "lora": "rimuru-tempest-s3-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_21": {
+        "on": false,
+        "lora": "mai-sakurajima-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_22": {
+        "on": false,
+        "lora": "Lee SeyoungPonyLora.safetensors",
+        "strength": 1
+      },
+      "lora_23": {
+        "on": false,
+        "lora": "Baek-Do rediIllustriousLoRA.safetensors",
+        "strength": 1
+      },
+      "lora_24": {
+        "on": false,
+        "lora": "Chen_ark2-03.safetensors",
+        "strength": 1
+      },
+      "lora_25": {
+        "on": false,
+        "lora": "sbeve-pdxl-nvwls-v1.safetensors",
+        "strength": 1
+      },
+      "lora_26": {
+        "on": false,
+        "lora": "d-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_27": {
+        "on": false,
+        "lora": "zani_wuwa_pdxl_goofy.safetensors",
+        "strength": 1
+      },
+      "lora_28": {
+        "on": false,
+        "lora": "clorinde_pony.safetensors",
+        "strength": 1
+      },
+      "lora_29": {
+        "on": false,
+        "lora": "yumeko-jabami-s2-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_30": {
+        "on": false,
+        "lora": "mona-megistus-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_31": {
+        "on": false,
+        "lora": "ChunSF.safetensors",
+        "strength": 1
+      },
+      "lora_32": {
+        "on": false,
+        "lora": "genshin-ganyu-ingame-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_33": {
+        "on": false,
+        "lora": "silvervale-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_34": {
+        "on": false,
+        "lora": "Pekomama_Pony-09.safetensors",
+        "strength": 1
+      },
+      "lora_35": {
+        "on": false,
+        "lora": "ouro-kronii-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_36": {
+        "on": false,
+        "lora": "ZZZ_Evelyn_Chevalier-000002.safetensors",
+        "strength": 1
+      },
+      "lora_37": {
+        "on": false,
+        "lora": "TiamatPdxlDwnsty.safetensors",
+        "strength": 1
+      },
+      "lora_38": {
+        "on": false,
+        "lora": "dva2.safetensors",
+        "strength": 1
+      },
+      "lora_39": {
+        "on": false,
+        "lora": "WidowmakerPonyLoRA.safetensors",
+        "strength": 1
+      },
+      "lora_40": {
+        "on": false,
+        "lora": "JustMrcyPonyLora.safetensors",
+        "strength": 1
+      },
+      "lora_41": {
+        "on": false,
+        "lora": "Domina_Vaira_Singhania_Overwatch.safetensors",
+        "strength": 1
+      },
+      "lora_42": {
+        "on": false,
+        "lora": "kafka-hsr-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_43": {
+        "on": false,
+        "lora": "zhuyuanPDXL_scarxzys.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "11",
+        0
+      ],
+      "clip": [
+        "11",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "29": {
+    "inputs": {
+      "ckpt_name": "prefectIllustriousXL_v5.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Load Checkpoint"
+    }
+  },
+  "31": {
+    "inputs": {
+      "add_noise": "enable",
+      "noise_seed": 113988197368523,
+      "steps": 25,
+      "cfg": 7,
+      "sampler_name": "euler_ancestral",
+      "scheduler": "simple",
+      "start_at_step": 0,
+      "end_at_step": 10000,
+      "return_with_leftover_noise": "disable",
+      "model": [
+        "9",
+        0
+      ],
+      "positive": [
+        "77",
+        0
+      ],
+      "negative": [
+        "38",
+        0
+      ],
+      "latent_image": [
+        "35",
+        0
+      ]
+    },
+    "class_type": "KSamplerAdvanced",
+    "_meta": {
+      "title": "KSampler (Advanced)"
+    }
+  },
+  "35": {
+    "inputs": {
+      "width": 800,
+      "height": 1200,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent Image"
+    }
+  },
+  "38": {
+    "inputs": {
+      "text": "pony, gaping, censored, monochrome, aidxlv05_neg, deformed hands, mutated hands, bad hands, multiple fingers, too many fingers, fused fingers, poorly drawn hands, lowres, bad anatomy, bad proportions, extra limbs, extra fingers, missing fingers, fewer digits, film, video, text, error, watermark, username, signature, parody, multiple views, shota, low quality, lowres, blurry, distortion, 3d, realistic, photo, cgi, bad hands, 6 fingers",
+      "clip": [
+        "21",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "40": {
+    "inputs": {
+      "samples": [
+        "31",
+        0
+      ],
+      "vae": [
+        "29",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "42": {
+    "inputs": {
+      "images": [
+        "40",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "55": {
+    "inputs": {
+      "stop_at_clip_layer": -2,
+      "clip": [
+        "29",
+        1
+      ]
+    },
+    "class_type": "CLIPSetLastLayer",
+    "_meta": {
+      "title": "CLIP Set Last Layer"
+    }
+  },
+  "57": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "106",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "59": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "Missionary Breeding.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "[hikari]missionary_holding_wrist_pony_v1.safetensors",
+        "strength": 1
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "reverse_missionary.safetensors",
+        "strength": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "cowgirl_position_nonpov_pony-000010.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "cowgirl-position-from-behind-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "squatting-cowgirl-position-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "cowgirl-position-breast-press-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "POV_Guided_Penetration_XL.safetensors",
+        "strength": 1
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "doggystyle-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "standing-doggystyle-from-side-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_11": {
+        "on": false,
+        "lora": "Doggystyle_Pov_2.0.safetensors",
+        "strength": 1
+      },
+      "lora_12": {
+        "on": false,
+        "lora": "mating_press_v0.2-pony.safetensors",
+        "strength": 1
+      },
+      "lora_13": {
+        "on": false,
+        "lora": "face_down_pony-6-pony.safetensors",
+        "strength": 1
+      },
+      "lora_14": {
+        "on": false,
+        "lora": "standing-split-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_15": {
+        "on": false,
+        "lora": "jackochallengesex.safetensors",
+        "strength": 1
+      },
+      "lora_16": {
+        "on": false,
+        "lora": "SideViewBJXL.safetensors",
+        "strength": 1
+      },
+      "lora_17": {
+        "on": false,
+        "lora": "perfect blowjob.safetensors",
+        "strength": 1
+      },
+      "lora_18": {
+        "on": false,
+        "lora": "deepthroat-ponyxl-lora-nochekaiser.safetensors",
+        "strength": -11.5
+      },
+      "lora_19": {
+        "on": false,
+        "lora": "vacuum_fellatio_xl.safetensors",
+        "strength": 1
+      },
+      "lora_20": {
+        "on": false,
+        "lora": "Boobjob1XL.safetensors",
+        "strength": 1
+      },
+      "lora_21": {
+        "on": false,
+        "lora": "sixtynine-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_22": {
+        "on": false,
+        "lora": "hands-up-paizuri-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_23": {
+        "on": false,
+        "lora": "standing-breast-press-handjob-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_24": {
+        "on": false,
+        "lora": "reverse-nursing-handjob-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_25": {
+        "on": false,
+        "lora": "naked-dogeza-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_26": {
+        "on": false,
+        "lora": "standing-cunnilingus-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_27": {
+        "on": false,
+        "lora": "cunnilingus-on-back-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 42.749999999999986
+      },
+      "lora_28": {
+        "on": false,
+        "lora": "testicle-sucking-ponyxl-lora-nochekaiser.safetensors",
+        "strength": -47.70000000000001
+      },
+      "lora_29": {
+        "on": false,
+        "lora": "Penis_Worship.safetensors",
+        "strength": 1
+      },
+      "lora_30": {
+        "on": false,
+        "lora": "full-nelson-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_31": {
+        "on": false,
+        "lora": "spooning-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_32": {
+        "on": false,
+        "lora": "sixtynine-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_33": {
+        "on": false,
+        "lora": "pussy sandwich.safetensors",
+        "strength": 1
+      },
+      "lora_34": {
+        "on": false,
+        "lora": "PresentingAssNSLT.safetensors",
+        "strength": 1
+      },
+      "lora_35": {
+        "on": false,
+        "lora": "spread_under_clothes_v0.1-pony.safetensors",
+        "strength": 1
+      },
+      "lora_36": {
+        "on": false,
+        "lora": "footjob-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_37": {
+        "on": false,
+        "lora": "double pen xl.safetensors",
+        "strength": 1
+      },
+      "lora_38": {
+        "on": false,
+        "lora": "hoshino-ruby-dance-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_39": {
+        "on": false,
+        "lora": "wedding-ring-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_40": {
+        "on": false,
+        "lora": "uterus-pose-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_41": {
+        "on": false,
+        "lora": "standing_sex_against_wall_from_above.safetensors",
+        "strength": 1.05
+      },
+      "lora_42": {
+        "on": false,
+        "lora": "Paizuri_Fellatio.safetensors",
+        "strength": 1
+      },
+      "lora_43": {
+        "on": false,
+        "lora": "fellatio-on-couch-v4-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_44": {
+        "on": false,
+        "lora": "uterus-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_45": {
+        "on": false,
+        "lora": "Blowjob Depth_alpha1.0_rank4_noxattn_last.safetensors",
+        "strength": 1
+      },
+      "lora_46": {
+        "on": false,
+        "lora": "Valkyria_Tentacles_Pony_V2.safetensors",
+        "strength": 1
+      },
+      "lora_47": {
+        "on": false,
+        "lora": "hug-and-suck-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_48": {
+        "on": false,
+        "lora": "Carrying-000005.safetensors",
+        "strength": 1
+      },
+      "lora_49": {
+        "on": false,
+        "lora": "lotusposition.safetensors",
+        "strength": 1
+      },
+      "lora_50": {
+        "on": false,
+        "lora": "Cunnilingus_On_Shoulders_Pose_LoRA-000017.safetensors",
+        "strength": 1
+      },
+      "lora_51": {
+        "on": false,
+        "lora": "head-between-thighs-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_52": {
+        "on": false,
+        "lora": "lap-pov-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_53": {
+        "on": false,
+        "lora": "BallSucking+Handjob-XL-V1.safetensors",
+        "strength": 1
+      },
+      "lora_54": {
+        "on": false,
+        "lora": "nursing-handjob-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_55": {
+        "on": false,
+        "lora": "reversegriphandjob_v1.safetensors",
+        "strength": 1
+      },
+      "lora_56": {
+        "on": false,
+        "lora": "cunnilingus-gesture-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_57": {
+        "on": false,
+        "lora": "penis-over-one-eye-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_58": {
+        "on": false,
+        "lora": "penis-over-one-eye-v3-illustriousxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_59": {
+        "on": false,
+        "lora": "reverse_upright_straddle_v0.2-pony.safetensors",
+        "strength": 1
+      },
+      "lora_60": {
+        "on": false,
+        "lora": "heart-shaped-boob-challenge-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_61": {
+        "on": false,
+        "lora": "guided-breast-grab-ponyxl-lora-nochekaiser(1).safetensors",
+        "strength": 1
+      },
+      "lora_62": {
+        "on": false,
+        "lora": "vacuum fellatio_PNXL.safetensors",
+        "strength": 1
+      },
+      "lora_63": {
+        "on": false,
+        "lora": "Testicle_Sucking.safetensors",
+        "strength": 2
+      },
+      "lora_64": {
+        "on": false,
+        "lora": "invisible-penis-doggystyle-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_65": {
+        "on": false,
+        "lora": "invisible-penis-missionary-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_66": {
+        "on": false,
+        "lora": "penis-shoulder-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "8",
+        0
+      ],
+      "clip": [
+        "8",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "71": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "wolf-holo-alpha-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "Myuri.safetensors",
+        "strength": 1
+      },
+      "lora_3": {
+        "on": false,
+        "lora": "Envy.safetensors",
+        "strength": 1
+      },
+      "lora_4": {
+        "on": false,
+        "lora": "tsundere-elf-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "akane-tendou-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_6": {
+        "on": false,
+        "lora": "hakari-hanazono-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_7": {
+        "on": false,
+        "lora": "nano-eiai-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_8": {
+        "on": false,
+        "lora": "karane-inda-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_9": {
+        "on": false,
+        "lora": "shizuka-yoshimoto-s1-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_10": {
+        "on": false,
+        "lora": "loghorizon-akatsuki-s2s3-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_11": {
+        "on": false,
+        "lora": "umamusume_agnestachyon_ponyXL.safetensors",
+        "strength": 1
+      },
+      "lora_12": {
+        "on": false,
+        "lora": "umamusume_manhattancafe_ponyXL.safetensors",
+        "strength": 1
+      },
+      "lora_13": {
+        "on": false,
+        "lora": "genshin-rosaria-ingame-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_14": {
+        "on": false,
+        "lora": "genshin-keqing-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_15": {
+        "on": false,
+        "lora": "genshin-nilou-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_16": {
+        "on": false,
+        "lora": "xianyun_genshinPDXL_scarxzys.safetensors",
+        "strength": 1
+      },
+      "lora_17": {
+        "on": false,
+        "lora": "rio-tsukatsuki-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_18": {
+        "on": false,
+        "lora": "marin-kitagawa-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_19": {
+        "on": false,
+        "lora": "yamashirorenn_pony.safetensors",
+        "strength": 1
+      },
+      "lora_20": {
+        "on": false,
+        "lora": "Fubuki_Sdxl-10.safetensors",
+        "strength": 1
+      },
+      "lora_21": {
+        "on": false,
+        "lora": "alexandrina_sebastiane_pdxl_v1.safetensors",
+        "strength": 1
+      },
+      "lora_22": {
+        "on": false,
+        "lora": "burnice_whitePDXL_scarxzys.safetensors",
+        "strength": 1
+      },
+      "lora_23": {
+        "on": false,
+        "lora": "arlecchino xl pd.safetensors",
+        "strength": 1
+      },
+      "lora_24": {
+        "on": false,
+        "lora": "Seraphine_KDA.safetensors",
+        "strength": 1
+      },
+      "lora_25": {
+        "on": false,
+        "lora": "mirrormaiden-gi-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_26": {
+        "on": false,
+        "lora": "mak1ma0XL_Pony_v1.safetensors",
+        "strength": 1
+      },
+      "lora_27": {
+        "on": false,
+        "lora": "0873 Genshin Impact - Arlecchino (fan costume)_v1_pony.safetensors",
+        "strength": 1
+      },
+      "lora_28": {
+        "on": false,
+        "lora": "Ye_Shunguang_Zenless_Zone_Zero_-_for_Pony-000003.safetensors",
+        "strength": 1
+      },
+      "lora_29": {
+        "on": false,
+        "lora": "hanako-urawa-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_30": {
+        "on": false,
+        "lora": "hasumi-hanekawa-ponyxl-lora-nochekaiser.safetensors",
+        "strength": 1
+      },
+      "lora_31": {
+        "on": false,
+        "lora": "bay-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_32": {
+        "on": false,
+        "lora": "clay-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "lora_33": {
+        "on": false,
+        "lora": "privaty-nikke-richy-v1_pdxl.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "2",
+        0
+      ],
+      "clip": [
+        "2",
+        1
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "77": {
+    "inputs": {
+      "text": "score_9, score_8_up, score_7_up, score_6_up, source_anime, masterpiece, best quality, highly detailed\n1female, solo, xianyun gi, green lips,under-rim eyewear,ponytail,hair ornament,long hair,black hair, milf, smooth body, feminine body, large breasts, wide hips, dark skin, looking at viewer, makeup, tube top, gold bikini, underboob, side strings, hoop earrings, large breasts, slim body, wide hips, red lipstick, smirk, hand on crotch,tibal tattoos, womb tattoo, \noutside, pool,\n<lora:ATRex_style:1>, TRexStudio, anime screencap\nsoft outdoor lighting, warm ambient light, subtle highlights on wet fabric, dramatic shadows,\nback shot, cowboy shot, dynamic pose, dutch angle",
+      "clip": [
+        "9",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "87": {
+    "inputs": {
+      "model_name": "bbox/face_yolov8n.pt"
+    },
+    "class_type": "UltralyticsDetectorProvider",
+    "_meta": {
+      "title": "UltralyticsDetectorProvider"
+    }
+  },
+  "88": {
+    "inputs": {
+      "model_name": "sam_vit_b_01ec64.pth",
+      "device_mode": "AUTO"
+    },
+    "class_type": "SAMLoader",
+    "_meta": {
+      "title": "SAMLoader (Impact)"
+    }
+  },
+  "91": {
+    "inputs": {
+      "model_name": "sam_vit_b_01ec64.pth",
+      "device_mode": "AUTO"
+    },
+    "class_type": "SAMLoader",
+    "_meta": {
+      "title": "SAMLoader (Impact)"
+    }
+  },
+  "92": {
+    "inputs": {
+      "model_name": "bbox/hand_yolov8s.pt"
+    },
+    "class_type": "UltralyticsDetectorProvider",
+    "_meta": {
+      "title": "UltralyticsDetectorProvider"
+    }
+  },
+  "101": {
+    "inputs": {
+      "image": "ComfyUI_temp_zjoyp_00011_.png [output]"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "106": {
+    "inputs": {
+      "image": [
+        "40",
+        0
+      ]
+    },
+    "class_type": "ImageUpscaleWithModel",
+    "_meta": {
+      "title": "Upscale Image (using Model)"
+    }
+  }
+}
